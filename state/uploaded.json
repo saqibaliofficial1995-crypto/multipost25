@@ -374,6 +374,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-16T15:54:47.728107+00:00"
+    },
+    "1GYeaBQe9q0SILzsxPHLjuPmQUaEbnhWV": {
+      "name": "5 Animals That Live In CAPE VERDE You Won't Believe \ud83d\ude31\ud83e\udd8e #shorts #animals #capeverde #wildlife #islands #gecko.mp4",
+      "yt_id": "im1MebZyIyQ",
+      "yt_url": "https://youtu.be/im1MebZyIyQ",
+      "title": "5 Animals You Won't Believe Live Here #Shorts",
+      "topic": "Cape Verde wildlife",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#wildlife",
+        "#CapeVerde"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-16T23:25:03.886311+00:00"
     }
   },
   "history": [
@@ -576,6 +591,14 @@
       "topic": "Scottish wildlife",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-16T15:54:47.728107+00:00"
+    },
+    {
+      "drive_id": "1GYeaBQe9q0SILzsxPHLjuPmQUaEbnhWV",
+      "yt_id": "im1MebZyIyQ",
+      "title": "5 Animals You Won't Believe Live Here #Shorts",
+      "topic": "Cape Verde wildlife",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-16T23:25:03.886311+00:00"
     }
   ]
 }
